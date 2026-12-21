@@ -92,25 +92,33 @@ export default function RegisterPage() {
     }
 
     setIsPending(true);
-    const { error } = await signUp.email({
-      name,
-      email,
-      password,
-      image: photoURL,
-    });
-    setIsPending(false);
 
-    if (error) {
+    try {
+      const { error } = await signUp.email({
+        name,
+        email,
+        password,
+        image: photoURL,
+      });
+
+      if (error) {
+        toast.error(
+          error.message ??
+            "We could not create your account. Please try again in a moment."
+        );
+        return;
+      }
+
+      toast.success("Your Sheba Circle account is ready. Welcome aboard!");
+      router.push("/");
+      router.refresh();
+    } catch {
       toast.error(
-        error.message ??
-          "We could not create your account. Please try again in a moment."
+        "Something went wrong while creating your account. Please try again."
       );
-      return;
+    } finally {
+      setIsPending(false);
     }
-
-    toast.success("Your Sheba Circle account is ready. Welcome aboard!");
-    router.push("/");
-    router.refresh();
   };
 
   return (

@@ -80,34 +80,48 @@ function LoginForm() {
     }
 
     setIsEmailPending(true);
-    const { error } = await signIn.email({ email, password });
-    setIsEmailPending(false);
 
-    if (error) {
-      toast.error(
-        error.message ??
-          "We could not sign you in. Check your credentials and try again."
-      );
-      return;
+    try {
+      const { error } = await signIn.email({ email, password });
+
+      if (error) {
+        toast.error(
+          error.message ??
+            "We could not sign you in. Check your credentials and try again."
+        );
+        return;
+      }
+
+      toast.success("Welcome back to Sheba Circle!");
+      router.push(callbackUrl);
+      router.refresh();
+    } catch {
+      toast.error("Something went wrong while signing you in. Please try again.");
+    } finally {
+      setIsEmailPending(false);
     }
-
-    toast.success("Welcome back to Sheba Circle!");
-    router.push(callbackUrl);
-    router.refresh();
   };
 
   const handleGoogleSignIn = async () => {
     setIsGooglePending(true);
-    const { error } = await signIn.social({
-      provider: "google",
-      callbackURL: callbackUrl,
-    });
 
-    if (error) {
-      setIsGooglePending(false);
+    try {
+      const { error } = await signIn.social({
+        provider: "google",
+        callbackURL: callbackUrl,
+      });
+
+      if (error) {
+        toast.error(
+          error.message ?? "Google sign-in failed. Please try again."
+        );
+      }
+    } catch {
       toast.error(
-        error.message ?? "Google sign-in failed. Please try again."
+        "Something went wrong while connecting to Google. Please try again."
       );
+    } finally {
+      setIsGooglePending(false);
     }
   };
 
