@@ -1,22 +1,42 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { headers } from "next/headers";
 import { auth } from "./lib/auth";
 
-export async function proxy(request: NextRequest) {
-  // Get the current user session
-  const session = await auth.api.getSession({
-    headers: await headers(),
-  });
+const protectedRoutes = [
+  "/create-event",
+  "/manage-events",
+  "/joined-events",
+  "/profile",
+];
 
-  // Check if the user is authenticated
-  if (!session?.user) {
-    return NextResponse.redirect(new URL("/login", request.url));
+export async function proxy(request: NextRequest) {
+  const { pathname, search } = request.nextUrl;
+
+  const isProtectedRoute = protectedRoutes.some(
+    (route) => pathname === route || pathname.startsWith(`${route}/`)
+  );
+
+  if (!isProtectedRoute) {
+    return NextResponse.next();
   }
 
-  // Allow authenticated users to continue
+  const session = await auth.api.getSession({
+    headers: request.headers,
+  });
+
+  if (!session?.user) {
+    const loginUrl = new URL("/login", request.url);
+    loginUrl.searchParams.set("callbackUrl", `${pathname}${search}`);
+    return NextResponse.redirect(loginUrl);
+  }
+
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ["/protected"],
+  matcher: [
+    "/create-event/:path*",
+    "/manage-events/:path*",
+    "/joined-events/:path*",
+    "/profile/:path*",
+  ],
 };
