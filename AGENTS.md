@@ -1,3 +1,37 @@
+# sheba-circle
+
+Next.js 16 App Router + React 19 + Tailwind v4 + shadcn (`base-nova` / Base UI) + Better Auth + MongoDB. All app code lives under `src/` (the stock README's `app/` paths are stale).
+
+## Commands
+
+- `npm run dev` / `npm run build` / `npm run start`
+- `npm run lint` runs the ESLint CLI directly (Next 16 removed `next lint`).
+- Typecheck with `npx tsc --noEmit`; there is no typecheck script.
+- No test runner or test script is configured.
+- Use npm (`package-lock.json` is the lockfile).
+
+## Next.js 16 quirks
+
+- This is Next 16.5 with breaking changes vs older training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing framework code.
+- Request middleware is `src/proxy.ts` exporting `proxy` (Node.js runtime only; `middleware` is deprecated). Its `config.matcher` currently only covers `/protected`, so new protected routes must be added there.
+- `AGENTS.md` contains managed blocks written by `next dev`; keep and commit them instead of deleting them.
+- React Compiler is enabled (`reactCompiler: true`); don't add manual memoization by default.
+- Tailwind v4 is CSS-first: theme/tokens are in `src/app/globals.css` (no `tailwind.config`). CSS is compiled by the `@tailwindcss/turbopack` loader configured in `next.config.ts`.
+
+## Auth and environment
+
+- Better Auth + MongoDB: server config `src/lib/auth.ts`, browser client `src/lib/auth-client.ts`, route handler `src/app/api/auth/[...all]/route.ts`.
+- `.env` is gitignored. Required keys: `MONGODB_URI`, `MONGODB_DB_NAME` (defaults to `sheba-circle`), `BETTER_AUTH_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`.
+- `src/lib/auth.ts` creates the `MongoClient` at module scope and relies on env for base URL/secret; don't hardcode these.
+- Auth pages use the `(auth)` route group, so they serve `/login` and `/register`.
+
+## UI conventions
+
+- shadcn style is `base-nova` backed by `@base-ui/react`, not Radix. Add components with the shadcn CLI so they match `components.json`.
+- Import alias `@/*` maps to `src/*`. `cn` is re-exported from the `cn` package in `src/lib/utils.ts`.
+- Use theme tokens from `globals.css` instead of raw colors.
+- The shadcn-generated `src/hooks/use-mobile.ts` currently fails `npm run lint` (`react-hooks/set-state-in-effect`); don't copy its synchronous `setState` in an effect pattern.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
