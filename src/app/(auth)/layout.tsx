@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { HeartHandshake } from "lucide-react";
+import { Logo } from "@/components/layout/logo";
 
 export default function AuthLayout({
   children,
@@ -17,15 +16,7 @@ export default function AuthLayout({
         className="pointer-events-none absolute -right-24 -bottom-32 size-72 rounded-full bg-primary/10 blur-3xl"
       />
 
-      <Link
-        href="/"
-        className="relative flex items-center gap-2 font-heading text-xl font-semibold"
-      >
-        <span className="flex size-9 items-center justify-center rounded-full bg-primary text-primary-foreground">
-          <HeartHandshake className="size-5" />
-        </span>
-        Sheba Circle
-      </Link>
+      <Logo className="relative" />
 
       <div className="relative w-full max-w-md">{children}</div>
 

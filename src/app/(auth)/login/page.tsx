@@ -23,6 +23,7 @@ import {
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
+import { authCallbackHref, safeCallbackUrl } from "@/lib/auth-redirect";
 import { signIn } from "@/lib/auth-client";
 
 function GoogleIcon() {
@@ -48,18 +49,11 @@ function GoogleIcon() {
   );
 }
 
-function safeCallbackUrl(value: string | null) {
-  if (!value || !value.startsWith("/") || value.startsWith("//")) {
-    return "/";
-  }
-
-  return value;
-}
-
 function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const callbackUrl = safeCallbackUrl(searchParams.get("callbackUrl"));
+  const registerHref = authCallbackHref("/register", callbackUrl);
 
   const [isEmailPending, setIsEmailPending] = useState(false);
   const [isGooglePending, setIsGooglePending] = useState(false);
@@ -211,7 +205,7 @@ function LoginForm() {
             <FieldDescription className="text-center">
               New to Sheba Circle?{" "}
               <Link
-                href="/register"
+                href={registerHref}
                 className="font-medium text-primary underline-offset-4 hover:underline"
               >
                 Create an account

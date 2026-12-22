@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { Check, Circle, Eye, EyeOff } from "lucide-react";
 import { toast } from "sonner";
 
@@ -22,6 +22,7 @@ import {
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import { Spinner } from "@/components/ui/spinner";
+import { authCallbackHref, safeCallbackUrl } from "@/lib/auth-redirect";
 import { signUp } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
 
@@ -51,8 +52,12 @@ function isValidPhotoUrl(value: string) {
   }
 }
 
-export default function RegisterPage() {
+function RegisterForm() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const callbackUrl = safeCallbackUrl(searchParams.get("callbackUrl"));
+  const loginHref = authCallbackHref("/login", callbackUrl);
+
   const [isPending, setIsPending] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [password, setPassword] = useState("");
@@ -110,7 +115,7 @@ export default function RegisterPage() {
       }
 
       toast.success("Your Sheba Circle account is ready. Welcome aboard!");
-      router.push("/");
+      router.push(callbackUrl);
       router.refresh();
     } catch {
       toast.error(
@@ -139,7 +144,7 @@ export default function RegisterPage() {
                 name="name"
                 type="text"
                 autoComplete="name"
-                placeholder="Abdullah Rahman"
+                placeholder="Abdur Rahman"
                 required
               />
             </Field>
@@ -247,7 +252,7 @@ export default function RegisterPage() {
             <FieldDescription className="text-center">
               Already have an account?{" "}
               <Link
-                href="/login"
+                href={loginHref}
                 className="font-medium text-primary underline-offset-4 hover:underline"
               >
                 Sign in
@@ -257,5 +262,17 @@ export default function RegisterPage() {
         </form>
       </CardContent>
     </Card>
+  );
+}
+
+export default function RegisterPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="h-[640px] animate-pulse rounded-xl bg-card ring-1 ring-foreground/10" />
+      }
+    >
+      <RegisterForm />
+    </Suspense>
   );
 }
