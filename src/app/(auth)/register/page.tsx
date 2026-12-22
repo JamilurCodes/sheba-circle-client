@@ -269,7 +269,7 @@ export default function RegisterPage() {
   return (
     <Suspense
       fallback={
-        <div className="h-[640px] animate-pulse rounded-xl bg-card ring-1 ring-foreground/10" />
+        <div className="h-160 animate-pulse rounded-xl bg-card ring-1 ring-foreground/10" />
       }
     >
       <RegisterForm />
