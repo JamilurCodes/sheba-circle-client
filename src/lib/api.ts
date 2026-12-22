@@ -102,10 +102,13 @@ export async function apiFetch<T>(
   return parseApiResponse<T>(response);
 }
 
-export async function getEventById(eventId: string): Promise<EventDetails> {
+export async function getEventById(
+  eventId: string,
+  options: { auth?: AuthMode } = {}
+): Promise<EventDetails> {
   const { data } = await apiFetch<EventDetails>(
     `/api/events/${encodeURIComponent(eventId)}`,
-    { auth: "optional" }
+    { auth: options.auth ?? "optional" }
   );
 
   return data;
