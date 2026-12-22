@@ -10,7 +10,7 @@ export function EventDetailsSkeleton() {
       <div aria-hidden="true">
         <div className="relative isolate overflow-hidden border-b border-border/70 bg-secondary/35">
           <div className="pointer-events-none absolute inset-0 -z-10">
-            <div className="absolute -top-28 -right-20 size-[26rem] rounded-full bg-accent/60 blur-3xl" />
+            <div className="absolute -top-28 -right-20 size-104 rounded-full bg-accent/60 blur-3xl" />
             <div className="absolute top-1/2 -left-32 size-80 rounded-full bg-primary/10 blur-3xl" />
           </div>
 
@@ -30,8 +30,8 @@ export function EventDetailsSkeleton() {
               </div>
 
               <div className="mt-4 space-y-0.5">
-                <Skeleton className="h-[2.35rem] w-full max-w-3xl sm:h-[2.8rem] lg:h-[3.75rem]" />
-                <Skeleton className="h-[2.35rem] w-2/3 max-w-xl sm:h-[2.8rem] lg:h-[3.75rem]" />
+                <Skeleton className="h-[2.35rem] w-full max-w-3xl sm:h-[2.8rem] lg:h-15" />
+                <Skeleton className="h-[2.35rem] w-2/3 max-w-xl sm:h-[2.8rem] lg:h-15" />
               </div>
 
               <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
@@ -45,7 +45,7 @@ export function EventDetailsSkeleton() {
         <div className="mx-auto w-full max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-10 xl:grid-cols-[minmax(0,1fr)_24rem]">
             <div className="min-w-0 space-y-6 sm:space-y-8">
-              <Skeleton className="aspect-[16/10] w-full rounded-2xl sm:aspect-[16/9] sm:rounded-3xl" />
+              <Skeleton className="aspect-16/10 w-full rounded-2xl sm:aspect-16/9] sm:rounded-3xl" />
 
               <div className="rounded-2xl bg-card p-5 ring-1 ring-foreground/10 sm:p-7 lg:p-8">
                 <Skeleton className="h-3 w-28" />

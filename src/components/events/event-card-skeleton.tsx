@@ -6,7 +6,7 @@ export function EventCardSkeleton() {
       aria-hidden="true"
       className="overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10"
     >
-      <Skeleton className="aspect-[16/10] w-full rounded-none" />
+      <Skeleton className="aspect-16/10 w-full rounded-none" />
       <div className="px-5 pt-5">
         <Skeleton className="h-6 w-4/5" />
       </div>

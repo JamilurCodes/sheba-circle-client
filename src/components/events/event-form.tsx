@@ -899,7 +899,7 @@ export function EventForm({
               aria-hidden="true"
             />
             <div className="min-w-0 space-y-1">
-              <p className="break-words">{formError.message}</p>
+              <p className="wrap-break-word">{formError.message}</p>
               {formError.showSignIn ? (
                 <p>
                   <Link

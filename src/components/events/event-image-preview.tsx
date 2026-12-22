@@ -152,7 +152,7 @@ export function EventImagePreview({
   return (
     <div
       className={cn(
-        "relative isolate aspect-[16/10] w-full overflow-hidden rounded-2xl border border-border/70 bg-muted",
+        "relative isolate aspect-16/10 w-full overflow-hidden rounded-2xl border border-border/70 bg-muted",
         className
       )}
     >

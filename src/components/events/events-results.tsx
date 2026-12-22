@@ -173,7 +173,7 @@ export async function EventsResults({ query }: EventsResultsProps) {
             <h2 className="font-heading text-xl font-semibold">
               No events match your filters
             </h2>
-            <p className="text-sm leading-6 break-words text-muted-foreground">
+            <p className="text-sm leading-6 wrap-break-word text-muted-foreground">
               {description}
             </p>
           </div>

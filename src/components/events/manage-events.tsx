@@ -193,7 +193,7 @@ function ManageEventsSkeleton() {
             key={index}
             className="flex h-full flex-col overflow-hidden rounded-2xl bg-card ring-1 ring-foreground/10"
           >
-            <Skeleton className="aspect-[16/10] w-full rounded-none" />
+            <Skeleton className="aspect-16/10 w-full rounded-none" />
             <div className="px-5 pt-5">
               <Skeleton className="h-6 w-4/5" />
             </div>
@@ -495,7 +495,7 @@ export function ManageEvents() {
               className="mt-1 size-4 shrink-0 text-brand-accent-foreground dark:text-brand-accent"
               aria-hidden="true"
             />
-            <p className="break-words">
+            <p className="wrap-break-word">
               <span className="font-semibold">
                 Event no longer available.
               </span>{" "}
@@ -609,7 +609,7 @@ export function ManageEvents() {
             </AlertDialogTitle>
             <AlertDialogDescription className="leading-6">
               This will permanently delete{" "}
-              <span className="font-semibold break-words text-foreground">
+              <span className="font-semibold wrap-break-word text-foreground">
                 “{eventToDelete?.title}”
               </span>{" "}
               and remove all participant registrations. This action cannot be
@@ -627,7 +627,7 @@ export function ManageEvents() {
                 aria-hidden="true"
               />
               <div className="min-w-0 space-y-1">
-                <p className="break-words">{deleteError.message}</p>
+                <p className="wrap-break-word">{deleteError.message}</p>
                 {deleteError.showSignIn ? (
                   <p>
                     <Link

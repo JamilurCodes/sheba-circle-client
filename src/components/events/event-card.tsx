@@ -38,7 +38,7 @@ export function EventCard({ event, className }: EventCardProps) {
         <EventThumbnail
           src={event.imageUrl}
           alt={`${event.title} — event photo`}
-          className="aspect-[16/10] w-full"
+          className="aspect-16/10 w-full"
         />
         <EventTypeBadge
           eventType={event.eventType}

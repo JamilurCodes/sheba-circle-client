@@ -50,7 +50,7 @@ export function ManageEventCard({
         <EventThumbnail
           src={event.imageUrl}
           alt={`${event.title} — event photo`}
-          className="aspect-[16/10] w-full"
+          className="aspect-16/10 w-full"
         />
         <EventTypeBadge
           eventType={event.eventType}
@@ -104,7 +104,7 @@ export function ManageEventCard({
             className="mt-0.5 size-4 shrink-0 text-primary"
             aria-hidden="true"
           />
-          <span className="line-clamp-2 break-words" title={location}>
+          <span className="line-clamp-2 wrap-break-word" title={location}>
             {location}
           </span>
         </p>
