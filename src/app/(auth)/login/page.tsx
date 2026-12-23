@@ -26,6 +26,8 @@ import { Spinner } from "@/components/ui/spinner";
 import { authCallbackHref, safeCallbackUrl } from "@/lib/auth-redirect";
 import { signIn } from "@/lib/auth-client";
 
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
 function GoogleIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true" className="size-4">
@@ -70,6 +72,11 @@ function LoginForm() {
 
     if (!email || !password) {
       toast.error("Enter both your email and password to continue.");
+      return;
+    }
+
+    if (!emailPattern.test(email)) {
+      toast.error("Please enter a valid email address.");
       return;
     }
 

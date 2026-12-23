@@ -21,7 +21,7 @@ Next.js 16 App Router + React 19 + Tailwind v4 + shadcn (`base-nova` / Base UI) 
 ## Auth and environment
 
 - Better Auth + MongoDB: server config `src/lib/auth.ts`, browser client `src/lib/auth-client.ts`, route handler `src/app/api/auth/[...all]/route.ts`.
-- `.env` is gitignored. Required keys: `MONGODB_URI`, `MONGODB_DB_NAME` (defaults to `sheba-circle`), `BETTER_AUTH_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`.
+- `.env` is gitignored. Required keys: `MONGODB_URI`, `MONGODB_DB_NAME` (defaults to `shebacircle`), `BETTER_AUTH_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`.
 - `src/lib/auth.ts` creates the `MongoClient` at module scope and relies on env for base URL/secret; don't hardcode these.
 - Auth pages use the `(auth)` route group, so they serve `/login` and `/register`.
 

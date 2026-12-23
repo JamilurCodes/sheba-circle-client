@@ -54,7 +54,7 @@ Copy `.env.example` to `.env.local` and configure the appropriate local or produ
 | `BETTER_AUTH_URL` | Yes | Server-side Better Auth origin; normally the deployed or local frontend URL. |
 | `NEXT_PUBLIC_BETTER_AUTH_URL` | Yes | Browser-visible Better Auth origin. |
 | `MONGODB_URI` | Yes | MongoDB connection URI used by Better Auth. |
-| `MONGODB_DB_NAME` | Yes | Shared database name; use `sheba-circle` with the server. |
+| `MONGODB_DB_NAME` | Yes | Shared database name; use `shebacircle` with the server. |
 | `BETTER_AUTH_SECRET` | Yes | Secret used by Better Auth for signing and encryption. |
 | `GOOGLE_CLIENT_ID` | Yes | Google OAuth application client ID. |
 | `GOOGLE_CLIENT_SECRET` | Yes | Google OAuth application client secret. |

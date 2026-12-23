@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import {
   CalendarPlus,
   CheckCircle2,
@@ -27,6 +28,15 @@ const GOOD_TO_KNOW = [
   "The category helps neighbours find the causes they care about most.",
   "Your profile name and email are attached automatically as the organiser.",
 ] as const;
+
+async function DevelopmentBulkImporterSlot() {
+  if (process.env.NODE_ENV !== "development") return null;
+
+  const { DevelopmentBulkEventImporter } = await import(
+    "@/components/events/development-bulk-event-importer"
+  );
+  return <DevelopmentBulkEventImporter />;
+}
 
 export default function CreateEventPage() {
   return (
@@ -83,8 +93,13 @@ export default function CreateEventPage() {
         className="relative mx-auto -mt-12 w-full max-w-7xl px-4 pb-16 sm:-mt-14 sm:px-6 sm:pb-20 lg:px-8 lg:pb-24"
       >
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] lg:items-start lg:gap-8">
-          <div className="min-w-0">
+          <div className="min-w-0 space-y-6">
             <EventForm />
+            {process.env.NODE_ENV === "development" ? (
+              <Suspense fallback={null}>
+                <DevelopmentBulkImporterSlot />
+              </Suspense>
+            ) : null}
           </div>
 
           <aside
