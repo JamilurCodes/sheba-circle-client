@@ -229,8 +229,10 @@ function ProfileEditor({ user, refetch }: ProfileEditorProps) {
     <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start lg:gap-8">
       <section
         aria-labelledby="profile-edit-heading"
-        className="order-2 rounded-2xl border border-border/70 bg-card p-5 shadow-lg shadow-primary/5 sm:p-7 lg:order-1"
+        className="order-2 overflow-hidden rounded-3xl border border-border/70 bg-card shadow-[0_20px_50px_-32px_rgba(34,51,39,0.38)] sm:p-0 lg:order-1"
       >
+        <div className="h-1.5 w-full bg-linear-to-r from-primary via-brand-accent to-primary/40" />
+        <div className="p-5 sm:p-7">
         <p className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
           Edit profile
         </p>
@@ -377,39 +379,63 @@ function ProfileEditor({ user, refetch }: ProfileEditorProps) {
             </div>
           </FieldGroup>
         </form>
+        </div>
       </section>
 
       <div className="order-1 flex flex-col gap-5 lg:sticky lg:top-24 lg:order-2">
         <section
           aria-labelledby="profile-preview-heading"
-          className="overflow-hidden rounded-2xl bg-card shadow-lg shadow-primary/5 ring-1 ring-foreground/10"
+          className="group relative isolate overflow-hidden rounded-3xl border border-primary/10 bg-card shadow-[0_24px_60px_-28px_rgba(34,51,39,0.45)] ring-1 ring-foreground/5"
         >
-          <div className="relative isolate overflow-hidden border-b border-border/70 bg-secondary/35 px-5 py-6">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-0 -z-10"
-            >
-              <div className="absolute -top-16 -right-10 size-44 rounded-full bg-accent/60 blur-3xl" />
-              <div className="absolute -bottom-16 -left-10 size-40 rounded-full bg-primary/10 blur-3xl" />
+          <div
+            aria-hidden="true"
+            className="absolute inset-x-0 top-0 h-28 bg-[linear-gradient(135deg,var(--primary)_0%,transparent_58%),linear-gradient(315deg,var(--accent)_0%,transparent_70%)] opacity-90"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute top-5 right-5 size-20 rounded-full border border-primary-foreground/20 bg-primary-foreground/5 backdrop-blur-sm"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute top-9 right-9 size-8 rounded-full bg-brand-accent/80 shadow-[0_0_28px_rgba(226,183,95,0.55)]"
+          />
+
+          <div className="relative border-b border-border/70 px-5 pt-5 pb-7 sm:px-6">
+            <div className="flex items-center justify-between gap-3">
+              <p className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/20 bg-card/85 px-3 py-1.5 text-[0.68rem] font-semibold tracking-[0.14em] text-primary uppercase shadow-sm backdrop-blur-md">
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "size-1.5 rounded-full",
+                    isDirty
+                      ? "bg-brand-accent"
+                      : "bg-emerald-500 motion-safe:animate-pulse"
+                  )}
+                />
+                {isDirty ? "Preview updated" : "Profile preview"}
+              </p>
+              <span className="rounded-full border border-primary-foreground/15 bg-card/75 px-2.5 py-1 text-[0.65rem] font-semibold tracking-[0.12em] text-muted-foreground uppercase backdrop-blur-md">
+                Member
+              </span>
             </div>
 
-            <p className="text-center text-xs font-semibold tracking-[0.16em] text-primary uppercase">
-              Profile preview
-            </p>
-
-            <div className="mt-4">
-              <ProfileAvatarPreview name={name} imageUrl={imageUrl} />
+            <div className="mt-8">
+              <ProfileAvatarPreview
+                name={name}
+                imageUrl={imageUrl}
+                isDirty={isDirty}
+              />
             </div>
 
-            <div className="mt-3 text-center">
+            <div className="mt-5 text-center">
               <h2
                 id="profile-preview-heading"
-                className="font-heading text-2xl font-semibold break-words"
+                className="font-heading text-[1.7rem] font-semibold leading-tight break-words"
               >
                 {displayName}
               </h2>
               {email ? (
-                <p className="mt-1 text-sm break-all text-muted-foreground">
+                <p className="mx-auto mt-1.5 max-w-full text-sm break-all text-muted-foreground">
                   {email}
                 </p>
               ) : null}
@@ -417,23 +443,30 @@ function ProfileEditor({ user, refetch }: ProfileEditorProps) {
                 <Badge
                   variant="outline"
                   className={cn(
-                    "mt-2.5 h-6 gap-1.5 px-2.5 text-[0.7rem] font-semibold tracking-wide",
+                    "mt-3 h-7 gap-1.5 rounded-full px-3 text-[0.68rem] font-semibold tracking-wide",
                     emailVerified
                       ? "border-primary/20 bg-primary/10 text-primary"
                       : "border-border bg-muted/60 text-muted-foreground"
                   )}
                 >
-                  <BadgeCheck className="size-3" aria-hidden="true" />
+                  <BadgeCheck className="size-3.5" aria-hidden="true" />
                   {emailVerified ? "Email verified" : "Email not verified"}
                 </Badge>
               ) : null}
             </div>
           </div>
 
-          <p className="border-t border-border/70 bg-muted/20 px-5 py-4 text-center text-xs leading-5 text-muted-foreground">
-            This is how you&apos;ll appear on events you host and activities you
-            join.
-          </p>
+          <div className="flex items-center gap-3 bg-muted/20 px-5 py-4 sm:px-6">
+            <span
+              aria-hidden="true"
+              className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary"
+            >
+              <UserRound className="size-4" />
+            </span>
+            <p className="text-xs leading-5 text-muted-foreground">
+              This is how neighbours will recognise you on Sheba Circle.
+            </p>
+          </div>
         </section>
 
         <section
