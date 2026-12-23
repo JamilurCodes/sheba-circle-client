@@ -1,24 +1,30 @@
 # Community photography credits
 
-These photographs are stored locally so the site does not depend on remote
-image hosts. They were resized and lightly recompressed for the web; everything
-else is unchanged. Follow the source links for full licence terms.
+These photographs document community-service activities in Bangladesh and are
+used as illustrative editorial images; they do not depict Sheba Circle events
+or imply endorsement by the people, organisations or photographers shown. The
+files are stored locally so the site does not depend on remote image hosts.
+They were resized and lightly recompressed for the web; everything else is
+unchanged. Follow the source links for full licence terms and attribution
+details.
 
 | Local file | Used for | Title & creator | Licence | Source |
 | --- | --- | --- | --- | --- |
-| `hero-volunteer-planting.jpg` | Homepage hero (main portrait) | “Volunteer planting” — Joshua Tree National Park (NPS) | Public domain | <https://commons.wikimedia.org/wiki/File:Volunteer_planting_(55066598612).jpg> |
-| `hero-volunteers-planting.jpg` | Homepage hero (secondary) | “Volunteers planting” — Joshua Tree National Park (NPS) | Public domain | <https://commons.wikimedia.org/wiki/File:Volunteers_planting_(55066598042).jpg> |
-| `gallery-plantation.jpg` | Gallery — Tree plantation | “Walmart volunteers planting trees” — U.S. Fish and Wildlife Service / DPLA | Public domain | <https://commons.wikimedia.org/wiki/File:Walmart_volunteers_planting_trees_-_DPLA_-_072cbd0ae599f5a9edb4433beb047c76.jpg> |
-| `gallery-cleanup.jpg` | Gallery — Neighbourhood cleanup | “Cleanup exercise in Ghana 4” — Esthee2010 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Cleanup_exercise_in_Ghana_4.jpg> |
-| `gallery-food.jpg` | Gallery — Food distribution | “Ready Food Box Distribution Program” — ONE SKY FAMILY FOUNDATION | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Ready_Food_Box_Distribution_Program_.jpg> |
-| `gallery-clothes.jpg` | Gallery — Clothes distribution | “Distribution of winter clothing by Needy Foundation” — Makhan1971 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Distribution_of_winter_clothing_by_Needy_Foundation.jpg> |
-| `gallery-awareness.jpg` | Gallery — Awareness & outreach | “FEMA - 38281 - CR Community Based outreach with Urban League” — George Armstrong / FEMA | Public domain | <https://commons.wikimedia.org/wiki/File:FEMA_-_38281_-_CR_Community_Based_outreach_with_Urban_League.jpg> |
-| `gallery-volunteering.jpg` | Gallery — Volunteer teams | “Sorting donations for Grenfell Tower fire victims” — ChiralJon | CC BY 2.0 | <https://commons.wikimedia.org/wiki/File:Sorting_donations_for_Grenfell_Tower_fire_victims.jpg> |
+| `hero-volunteer-planting.jpg` | Homepage hero (main portrait) | “পার্বতীচরণ দীঘির পাড়ে বৃক্ষরোপণ” (Tree planting on the bank of Parbati Charan Dighi) — Sobahansir | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80%E0%A6%9A%E0%A6%B0%E0%A6%A3_%E0%A6%A6%E0%A7%80%E0%A6%98%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A6%A3.jpg> |
+| `hero-volunteers-planting.jpg` | Homepage hero (secondary) | “Saint Martin's Island Cleanup Drive By Ministry Of Environment 2025-02-12 (PID-0003540)” — Press Information Department | Public domain | <https://commons.wikimedia.org/wiki/File:Saint_Martin%27s_Island_Cleanup_Drive_By_Ministry_Of_Environment_2025-02-12_(PID-0003540).jpg> |
+| `gallery-plantation.jpg` | Gallery — Tree plantation | “বৃক্ষ রোপণ, Palash Adhikary, Nirab Adhikary Nitish Adhikary, Bahadurpur High School, Agailjhara, Barisal” (Tree planting, Bahadurpur High School, Agailjhara, Barisal) — Nirab Adhikary 2017 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7_%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A6%A3,_Palash_Adhikary,_Nirab_Adhikary_Nitish_Adhikary,_Bahadurpur_High_School,_Agailjhara,_Barisal.jpg> |
+| `gallery-cleanup.jpg` | Gallery — Neighbourhood cleanup | “Let's Do It! Bangladesh 2012” — Let's Do It! World | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Let%27s_Do_It!_Bangladesh_2012.jpg> |
+| `gallery-food.jpg` | Gallery — Food distribution | “Food Distribution to Unemployed Poor People, Rajshahi, 2021-04-24 (PID-0029467)” — Press Information Department | Public domain | <https://commons.wikimedia.org/wiki/File:Food_Distribution_to_Unemployed_Poor_People,_Rajshahi,_2021-04-24_(PID-0029467).jpg> |
+| `gallery-clothes.jpg` | Gallery — Clothes distribution | “Blankets distribution by Baliati, Bangladesh” — Belur Math, Howrah | Public Domain Mark 1.0 | <https://www.flickr.com/photos/belurmath/46847149165> |
+| `gallery-awareness.jpg` | Gallery — Awareness & outreach | “Health Service” — Koushikroy14 | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:Health_Service.jpg> |
+| `gallery-volunteering.jpg` | Gallery — Volunteer teams | “BCYSA Sylhet Program” — AbuSayeed | CC BY-SA 4.0 | <https://commons.wikimedia.org/wiki/File:BCYSA_Sylhet_Program.jpg> |
 
 Licence references:
 
-- CC BY 2.0: <https://creativecommons.org/licenses/by/2.0/>
 - CC BY-SA 4.0: <https://creativecommons.org/licenses/by-sa/4.0/>
+- Public Domain Mark 1.0: <https://creativecommons.org/publicdomain/mark/1.0/>
+- Works by the Press Information Department are tagged `{{PD-BDGov-PID}}` on
+  Wikimedia Commons.
 
 The CC BY-SA images are adaptations (resized/recompressed, and cropped by the
 browser at display time) and remain available under CC BY-SA 4.0.

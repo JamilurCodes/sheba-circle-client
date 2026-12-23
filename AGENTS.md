@@ -1,6 +1,6 @@
 # sheba-circle
 
-Next.js 16 App Router + React 19 + Tailwind v4 + shadcn (`base-nova` / Base UI) + Better Auth + MongoDB. All app code lives under `src/` (the stock README's `app/` paths are stale).
+Next.js 16 App Router + React 19 + Tailwind v4 + shadcn (`base-nova` / Base UI) + Better Auth + MongoDB. App code lives under `src/`; the separate Express API and deployment setup are documented in `README.md`.
 
 ## Commands
 
@@ -12,25 +12,26 @@ Next.js 16 App Router + React 19 + Tailwind v4 + shadcn (`base-nova` / Base UI) 
 
 ## Next.js 16 quirks
 
-- This is Next 16.5 with breaking changes vs older training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing framework code.
-- Request middleware is `src/proxy.ts` exporting `proxy` (Node.js runtime only; `middleware` is deprecated). Its `config.matcher` currently only covers `/protected`, so new protected routes must be added there.
+- Request middleware is `src/proxy.ts` exporting `proxy` (Node.js runtime only; `middleware` is deprecated). It guards `/create-event`, `/manage-events`, `/joined-events`, and `/profile` via `protectedRoutes` + `config.matcher`; add new protected routes in both places. It only checks for a Better Auth session cookie optimistically — API/server code still verifies the session and JWT.
+- Route groups: `src/app/(site)/` holds app pages, `src/app/(auth)/` serves `/login` and `/register`.
 - `AGENTS.md` contains managed blocks written by `next dev`; keep and commit them instead of deleting them.
 - React Compiler is enabled (`reactCompiler: true`); don't add manual memoization by default.
 - Tailwind v4 is CSS-first: theme/tokens are in `src/app/globals.css` (no `tailwind.config`). CSS is compiled by the `@tailwindcss/turbopack` loader configured in `next.config.ts`.
 
-## Auth and environment
+## Auth, API, and environment
 
 - Better Auth + MongoDB: server config `src/lib/auth.ts`, browser client `src/lib/auth-client.ts`, route handler `src/app/api/auth/[...all]/route.ts`.
-- `.env` is gitignored. Required keys: `MONGODB_URI`, `MONGODB_DB_NAME` (defaults to `shebacircle`), `BETTER_AUTH_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`.
-- `src/lib/auth.ts` creates the `MongoClient` at module scope and relies on env for base URL/secret; don't hardcode these.
-- Auth pages use the `(auth)` route group, so they serve `/login` and `/register`.
+- `.env` / `.env.local` are gitignored; `.env.example` lists the required keys: `MONGODB_URI`, `MONGODB_DB_NAME` (defaults to `shebacircle`), `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `NEXT_PUBLIC_BETTER_AUTH_URL`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `NEXT_PUBLIC_API_URL`.
+- `src/lib/auth.ts` creates the `MongoClient` at module scope and relies on env for base URL/secret; don't hardcode these. Its password-policy hook requires at least 6 characters with uppercase and lowercase letters, and the JWT plugin is enabled.
+- The frontend talks to a separate Express API at `NEXT_PUBLIC_API_URL`. Browser calls in `src/lib/api.ts` mint a short-lived Better Auth JWT and send it as `Authorization: Bearer ...` with `credentials: "omit"`; public server-side GETs use `src/lib/api-server.ts` without auth or cookies. Don't add cookie auth to API calls.
 
 ## UI conventions
 
 - shadcn style is `base-nova` backed by `@base-ui/react`, not Radix. Add components with the shadcn CLI so they match `components.json`.
 - Import alias `@/*` maps to `src/*`. `cn` is re-exported from the `cn` package in `src/lib/utils.ts`.
-- Use theme tokens from `globals.css` instead of raw colors.
-- The shadcn-generated `src/hooks/use-mobile.ts` currently fails `npm run lint` (`react-hooks/set-state-in-effect`); don't copy its synchronous `setState` in an effect pattern.
+- Use theme tokens from `globals.css` instead of raw colors. Fonts are configured in `src/app/layout.tsx` (`Geist`, `Fraunces` as `--font-heading`); use `font-heading` for editorial headings.
+- Community images in `public/images/community/` use fixed filenames referenced by components and docs; credits are duplicated in `CREDITS.md` and `PHOTO_CREDITS` in `src/components/home/community-gallery.tsx` — update both when replacing photos.
+- `docs/demo-events.md` records demo events already inserted into the production database; don't treat them as local fixtures.
 
 <!-- BEGIN:nextjs-agent-rules -->
 

@@ -124,7 +124,7 @@ function AccountInfoRow({
         <dt className="text-[0.7rem] font-semibold tracking-[0.14em] text-muted-foreground uppercase">
           {label}
         </dt>
-        <dd className="mt-1 text-sm leading-6 font-medium break-words text-foreground">
+        <dd className="mt-1 text-sm leading-6 font-medium wrap-break-word text-foreground">
           {children}
         </dd>
       </div>
@@ -430,7 +430,7 @@ function ProfileEditor({ user, refetch }: ProfileEditorProps) {
             <div className="mt-5 text-center">
               <h2
                 id="profile-preview-heading"
-                className="font-heading text-[1.7rem] font-semibold leading-tight break-words"
+                className="font-heading text-[1.7rem] font-semibold leading-tight wrap-break-word"
               >
                 {displayName}
               </h2>

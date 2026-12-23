@@ -28,42 +28,42 @@ interface PhotoCredit {
 const GALLERY_ITEMS: readonly GalleryItem[] = [
   {
     src: "/images/community/gallery-plantation.jpg",
-    alt: "Volunteers carry young tree saplings across a grassy field during a community planting day.",
+    alt: "Young volunteers crouch in the soil to plant a sapling at Bahadurpur High School in Barisal.",
     label: "Tree plantation",
     description: "Saplings finding new homes across neighbourhood fields.",
     icon: TreePine,
   },
   {
     src: "/images/community/gallery-cleanup.jpg",
-    alt: "A team of volunteers in high-visibility vests clears litter from a neighbourhood street.",
+    alt: "Volunteers in white shirts gather litter into sacks during a community cleanup drive in Bangladesh.",
     label: "Neighbourhood cleanup",
     description: "Neighbours turning shared streets back into places to be proud of.",
     icon: Trash2,
   },
   {
     src: "/images/community/gallery-food.jpg",
-    alt: "Volunteers in masks and gloves hand packed food parcels to children and families waiting in line.",
+    alt: "A woman in a red scarf receives a bag of food supplies from masked volunteers across an outdoor table.",
     label: "Food distribution",
     description: "Packed meals passed hand to hand with dignity and care.",
     icon: UtensilsCrossed,
   },
   {
     src: "/images/community/gallery-clothes.jpg",
-    alt: "Women hold up folded winter clothes during a community clothing distribution drive.",
+    alt: "Volunteers hand folded blankets from tables piled high with quilts during a winter distribution drive.",
     label: "Clothes distribution",
     description: "Warm layers shared with families through the colder months.",
     icon: Shirt,
   },
   {
     src: "/images/community/gallery-awareness.jpg",
-    alt: "Community partners talk around a table beneath a poster that reads We Are Making a Difference.",
+    alt: "A health worker in a patterned headscarf writes in a register at a maternal health camp while two women sit beside her.",
     label: "Awareness & outreach",
     description: "Local groups planning how to reach more people together.",
     icon: Megaphone,
   },
   {
     src: "/images/community/gallery-volunteering.jpg",
-    alt: "Volunteers open boxes of donated supplies during a community relief effort.",
+    alt: "Volunteers in blue vests and face masks gather for a group photo at a relief distribution programme in Sylhet.",
     label: "Volunteer teams",
     description: "Ordinary people showing up and making a busy day feel lighter.",
     icon: UsersRound,
@@ -72,52 +72,55 @@ const GALLERY_ITEMS: readonly GalleryItem[] = [
 
 const PHOTO_CREDITS: readonly PhotoCredit[] = [
   {
-    title: "Volunteer planting",
-    creator: "Joshua Tree National Park (NPS)",
-    license: "Public domain",
-    href: "https://commons.wikimedia.org/wiki/File:Volunteer_planting_(55066598612).jpg",
-  },
-  {
-    title: "Volunteers planting",
-    creator: "Joshua Tree National Park (NPS)",
-    license: "Public domain",
-    href: "https://commons.wikimedia.org/wiki/File:Volunteers_planting_(55066598042).jpg",
-  },
-  {
-    title: "Walmart volunteers planting trees",
-    creator: "U.S. Fish and Wildlife Service / DPLA",
-    license: "Public domain",
-    href: "https://commons.wikimedia.org/wiki/File:Walmart_volunteers_planting_trees_-_DPLA_-_072cbd0ae599f5a9edb4433beb047c76.jpg",
-  },
-  {
-    title: "Cleanup exercise in Ghana 4",
-    creator: "Esthee2010",
+    title: "Tree planting on the bank of Parbati Charan Dighi",
+    creator: "Sobahansir",
     license: "CC BY-SA 4.0",
-    href: "https://commons.wikimedia.org/wiki/File:Cleanup_exercise_in_Ghana_4.jpg",
+    href: "https://commons.wikimedia.org/wiki/File:%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80%E0%A6%9A%E0%A6%B0%E0%A6%A3_%E0%A6%A6%E0%A7%80%E0%A6%98%E0%A6%BF%E0%A6%B0_%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A7%87_%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A6%A3.jpg",
   },
   {
-    title: "Ready Food Box Distribution Program",
-    creator: "ONE SKY FAMILY FOUNDATION",
-    license: "CC BY-SA 4.0",
-    href: "https://commons.wikimedia.org/wiki/File:Ready_Food_Box_Distribution_Program_.jpg",
-  },
-  {
-    title: "Distribution of winter clothing by Needy Foundation",
-    creator: "Makhan1971",
-    license: "CC BY-SA 4.0",
-    href: "https://commons.wikimedia.org/wiki/File:Distribution_of_winter_clothing_by_Needy_Foundation.jpg",
-  },
-  {
-    title: "FEMA - 38281 - CR Community Based outreach with Urban League",
-    creator: "George Armstrong / FEMA",
+    title:
+      "Saint Martin's Island Cleanup Drive By Ministry Of Environment 2025-02-12 (PID-0003540)",
+    creator: "Press Information Department",
     license: "Public domain",
-    href: "https://commons.wikimedia.org/wiki/File:FEMA_-_38281_-_CR_Community_Based_outreach_with_Urban_League.jpg",
+    href: "https://commons.wikimedia.org/wiki/File:Saint_Martin%27s_Island_Cleanup_Drive_By_Ministry_Of_Environment_2025-02-12_(PID-0003540).jpg",
   },
   {
-    title: "Sorting donations for Grenfell Tower fire victims",
-    creator: "ChiralJon",
-    license: "CC BY 2.0",
-    href: "https://commons.wikimedia.org/wiki/File:Sorting_donations_for_Grenfell_Tower_fire_victims.jpg",
+    title:
+      "Tree planting, Palash Adhikary, Nirab Adhikary, Nitish Adhikary, Bahadurpur High School, Agailjhara, Barisal",
+    creator: "Nirab Adhikary 2017",
+    license: "CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:%E0%A6%AC%E0%A7%83%E0%A6%95%E0%A7%8D%E0%A6%B7_%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A6%A3,_Palash_Adhikary,_Nirab_Adhikary_Nitish_Adhikary,_Bahadurpur_High_School,_Agailjhara,_Barisal.jpg",
+  },
+  {
+    title: "Let's Do It! Bangladesh 2012",
+    creator: "Let's Do It! World",
+    license: "CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Let%27s_Do_It!_Bangladesh_2012.jpg",
+  },
+  {
+    title:
+      "Food Distribution to Unemployed Poor People, Rajshahi, 2021-04-24 (PID-0029467)",
+    creator: "Press Information Department",
+    license: "Public domain",
+    href: "https://commons.wikimedia.org/wiki/File:Food_Distribution_to_Unemployed_Poor_People,_Rajshahi,_2021-04-24_(PID-0029467).jpg",
+  },
+  {
+    title: "Blankets distribution by Baliati, Bangladesh",
+    creator: "Belur Math, Howrah",
+    license: "Public Domain Mark 1.0",
+    href: "https://www.flickr.com/photos/belurmath/46847149165",
+  },
+  {
+    title: "Health Service",
+    creator: "Koushikroy14",
+    license: "CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:Health_Service.jpg",
+  },
+  {
+    title: "BCYSA Sylhet Program",
+    creator: "AbuSayeed",
+    license: "CC BY-SA 4.0",
+    href: "https://commons.wikimedia.org/wiki/File:BCYSA_Sylhet_Program.jpg",
   },
 ];
 

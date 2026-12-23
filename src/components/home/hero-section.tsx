@@ -17,7 +17,7 @@ export function HeroSection() {
       className="relative isolate overflow-hidden"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute -top-32 -right-24 size-[30rem] rounded-full bg-accent/60 blur-3xl" />
+        <div className="absolute -top-32 -right-24 size-120 rounded-full bg-accent/60 blur-3xl" />
         <div className="absolute top-1/2 -left-40 size-96 rounded-full bg-primary/10 blur-3xl" />
       </div>
 
@@ -86,10 +86,10 @@ export function HeroSection() {
           />
 
           <div className="relative ml-auto w-[86%] sm:w-[82%]">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-muted shadow-2xl shadow-primary/15 ring-1 ring-foreground/10">
+            <div className="relative aspect-4/5 overflow-hidden rounded-[2rem] bg-muted shadow-2xl shadow-primary/15 ring-1 ring-foreground/10">
               <Image
                 src="/images/community/hero-volunteer-planting.jpg"
-                alt="A volunteer in a bright vest kneels beside seedlings in the back of a truck before planting them."
+                alt="Schoolgirls in blue uniforms kneel together to plant a sapling on the bank of a pond."
                 fill
                 preload
                 fetchPriority="high"
@@ -114,7 +114,7 @@ export function HeroSection() {
               <div className="relative aspect-square">
                 <Image
                   src="/images/community/hero-volunteers-planting.jpg"
-                  alt="Two volunteers planting tree seedlings together on a sunny hillside."
+                  alt="Volunteers in blue hairnets and gloves fill a sack with collected waste during an island cleanup."
                   fill
                   sizes="(min-width: 1024px) 18vw, 38vw"
                   className="object-cover object-center"
