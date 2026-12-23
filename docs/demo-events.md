@@ -46,7 +46,7 @@ https://sheba-circle-client.vercel.app/images/community/gallery-awareness.jpg
 ## Verification checklist
 
 - [x] Deployed frontend and API origins configured in environment variables.
-- [ ] Google OAuth production callback: Google currently returns `redirect_uri_mismatch` because the production origin has not been added in Google Cloud Console. Add authorized JavaScript origin `https://sheba-circle-client.vercel.app` and authorized redirect URI `https://sheba-circle-client.vercel.app/api/auth/callback/google` to the OAuth 2.0 Web client. Better Auth itself is already configured with the production callback URL.
+- [x] Google OAuth production callback verified: Google accepts `https://sheba-circle-client.vercel.app/api/auth/callback/google` and routes to the Google sign-in page with no `redirect_uri_mismatch` error. Authorized JavaScript origin `https://sheba-circle-client.vercel.app` and redirect URI are configured in Google Cloud Console.
 - [x] All seven future events created through the production API with JWT authorization.
 - [x] Creator metadata stored from the verified JWT (`createdByEmail`, `createdById`, `createdByName`).
 - [x] Public event listing returns future events sorted by date.
