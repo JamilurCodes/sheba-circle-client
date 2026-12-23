@@ -4,9 +4,11 @@ Sheba Circle is a community-service event platform for discovering, creating, jo
 
 ## Live application
 
-**Live deployed URL:** Not yet confirmed. Add the final public frontend URL here before submission.
+- **Live site URL:** https://sheba-circle-client.vercel.app
+- **Live API:** https://sheba-circle-server.vercel.app
+- **API health check:** https://sheba-circle-server.vercel.app/health
 
-The repository does not currently contain a verified deployed application URL.
+The production client and Express API are deployed on Vercel and share the `shebacircle` MongoDB database. The client exposes the public upcoming events pages and redirects unauthenticated visitors away from private pages with `/login?callbackUrl=...`; signed-in users stay on private pages across reloads.
 
 ## Main features
 
@@ -108,28 +110,26 @@ npm run build
 npm run start
 ```
 
-## Screenshots
+## Visual preview
 
-Final browser screenshots should be captured after deployment and saved in `docs/screenshots/`. Relevant views include the homepage, upcoming events, event details, private account pages, and dark mode.
-
-The repository currently includes community visual assets used by the interface:
+The interface uses community photography stored in `public/images/community/` for the hero, gallery, and event thumbnails. Image attribution is documented in `public/images/community/CREDITS.md`.
 
 ![Community plantation](public/images/community/gallery-plantation.jpg)
 
 ![Community volunteer event](public/images/community/gallery-volunteering.jpg)
 
-Image attribution is documented in `public/images/community/CREDITS.md`.
-
 ## Deployment
 
-Deploy the Next.js application to Vercel or another Node-compatible host. Configure every required environment variable in the hosting dashboard and set:
+The application is deployed at https://sheba-circle-client.vercel.app with the API at https://sheba-circle-server.vercel.app.
+
+To deploy from source, host the Next.js application on Vercel or another Node-compatible host, configure every required environment variable in the hosting dashboard, and set:
 
 - `BETTER_AUTH_URL` and `NEXT_PUBLIC_BETTER_AUTH_URL` to the exact public frontend origin.
 - `NEXT_PUBLIC_API_URL` to the public Express API origin.
 - `CORS_ORIGINS` on the server to include the exact frontend origin.
-- Google OAuth authorized origins and redirect URLs to match the deployed frontend.
+- Google OAuth authorized JavaScript origins and redirect URIs to match the deployed frontend.
 
-Do not invent or guess a production URL. Confirm and document the real live URL after deployment.
+Add `https://<deployed-frontend-origin>` to Google OAuth authorized JavaScript origins and `https://<deployed-frontend-origin>/api/auth/callback/google` to authorized redirect URIs so social sign-in completes on the live domain.
 
 ## Related repository
 

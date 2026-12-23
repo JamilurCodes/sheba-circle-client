@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { auth } from "./lib/auth";
+import { getSessionCookie } from "better-auth/cookies";
 
 const protectedRoutes = [
   "/create-event",
@@ -8,7 +8,7 @@ const protectedRoutes = [
   "/profile",
 ];
 
-export async function proxy(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
   const isProtectedRoute = protectedRoutes.some(
@@ -19,11 +19,12 @@ export async function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const session = await auth.api.getSession({
-    headers: request.headers,
-  });
+  // Optimistic presence check only: reading MongoDB from the proxy runtime
+  // proved unreliable on serverless deployments. API routes still verify the
+  // full session and JWT before returning any protected data.
+  const sessionCookie = getSessionCookie(request);
 
-  if (!session?.user) {
+  if (!sessionCookie) {
     const loginUrl = new URL("/login", request.url);
     loginUrl.searchParams.set("callbackUrl", `${pathname}${search}`);
     return NextResponse.redirect(loginUrl);

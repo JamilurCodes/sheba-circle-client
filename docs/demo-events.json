@@ -3,7 +3,7 @@
     "title": "Green Sylhet Tree Plantation Drive",
     "description": "Join local volunteers for a morning of tree planting along a busy roadside in Sylhet. We will prepare planting pits, set young shade trees into the soil, and water them before the day warms up. Saplings, gloves, watering cans, and light refreshments will be available on site. Wear comfortable shoes and bring a reusable water bottle if you can. Volunteers of all ages are welcome, and no previous gardening experience is needed.",
     "eventType": "Plantation",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-plantation.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-plantation.jpg",
     "location": "Shahi Eidgah area, Sylhet, Bangladesh",
     "eventDate": "2026-12-27T08:30:00+06:00"
   },
@@ -11,7 +11,7 @@
     "title": "Surma Riverside Community Cleanup",
     "description": "Help keep the Surma riverfront clean and welcoming for everyone. Volunteers will collect litter and plastic waste along the riverbank, sort recyclable material into separate bags, and record what we gather so the community can track progress. Gloves, collection bags, and drinking water will be provided. Please wear clothes you do not mind getting dusty and bring a reusable water bottle. Families and first-time volunteers are welcome to join for as long as they are able.",
     "eventType": "Cleanup",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-cleanup.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-cleanup.jpg",
     "location": "Kazir Bazar riverfront, Surma River, Sylhet",
     "eventDate": "2027-01-02T09:00:00+06:00"
   },
@@ -19,7 +19,7 @@
     "title": "Community Essentials Donation Drive",
     "description": "Support neighbours by contributing essential household items for a community donation drive. Volunteers will welcome donors, check and sort donated items into family packs, and label boxes so they are easy to distribute. Items needed include soap, toothpaste, sanitary products, notebooks, pens, and clean towels. If you are helping to organise, please arrive a little early to set up the sorting tables. Donations gathered during the drive will be shared with community volunteers for local distribution.",
     "eventType": "Donation",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-volunteering.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-volunteering.jpg",
     "location": "Zindabazar, Sylhet, Bangladesh",
     "eventDate": "2027-01-06T10:30:00+06:00"
   },
@@ -27,7 +27,7 @@
     "title": "Winter Clothes Sharing Day",
     "description": "Share warm winter clothing with families who need extra layers during the colder weeks. Volunteers will collect, sort, and pack clean jackets, sweaters, blankets, and socks by size before they are handed on to neighbours in Sylhet. Please bring gently used items that are washed and in good condition, or come along to help sort and pack. Small tables, bags, and cups of tea will be ready at the venue. Every pair of helping hands makes the morning feel warmer.",
     "eventType": "Clothes Distribution",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-clothes.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-clothes.jpg",
     "location": "Ambarkhana, Sylhet, Bangladesh",
     "eventDate": "2027-01-09T15:00:00+06:00"
   },
@@ -35,7 +35,7 @@
     "title": "Community Food Support Initiative",
     "description": "Join a community food packing and distribution session for households facing a difficult stretch. Volunteers will check supplies, pack rice, lentils, oil, vegetables, and dry food into balanced family parcels, then help distribute parcels to nearby households with care and respect for privacy. Please wear comfortable clothing and bring a reusable water bottle. Those with experience handling food should let the coordinator know on arrival. We will work together in small teams and take breaks regularly.",
     "eventType": "Food Distribution",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-food.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-food.jpg",
     "location": "Tilagarh, Sylhet, Bangladesh",
     "eventDate": "2027-01-13T16:30:00+06:00"
   },
@@ -43,7 +43,7 @@
     "title": "Youth Environmental Awareness Workshop",
     "description": "Join an interactive workshop on practical environmental care in everyday life. Participants will explore waste separation, water conservation, tree care, and how small changes at home, school, or work can help keep Sylhet cleaner and greener. The session includes short talks, group activities, and a planning exercise where teams design an action they can start in their own neighbourhood. Notebooks, worksheets, and drinking water will be provided. No prior knowledge is required, and questions are welcome throughout.",
     "eventType": "Awareness",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-awareness.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-awareness.jpg",
     "location": "Chouhatta, Sylhet, Bangladesh",
     "eventDate": "2027-01-16T11:00:00+06:00"
   },
@@ -51,7 +51,7 @@
     "title": "Community Volunteer Orientation",
     "description": "Learn how community volunteer activities are planned, run, and kept safe in Sylhet. This orientation introduces participants to event roles, team communication, respectful conduct, basic first aid reminders, and how to report concerns during an activity. Volunteers will meet the activity coordinators, walk through a simple event checklist, and take part in a short practice session. The session is useful for anyone who wants to host an event or join future activities with confidence. Light refreshments will be served, and no experience is needed.",
     "eventType": "Other",
-    "imageUrl": "https://YOUR-DEPLOYED-FRONTEND-ORIGIN.example/images/community/gallery-volunteering.jpg",
+    "imageUrl": "https://sheba-circle-client.vercel.app/images/community/gallery-volunteering.jpg",
     "location": "Subid Bazar, Sylhet, Bangladesh",
     "eventDate": "2027-01-17T18:00:00+06:00"
   }
