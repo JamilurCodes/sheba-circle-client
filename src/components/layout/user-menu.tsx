@@ -128,7 +128,7 @@ export function UserMenu() {
           className="h-10 cursor-pointer gap-2.5 rounded-lg px-2"
         >
           {isSigningOut ? <Spinner /> : <LogOut aria-hidden="true" />}
-          {isSigningOut ? "Signing out..." : "Sign out"}
+          {isSigningOut ? "Signing out..." : "Log out"}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>

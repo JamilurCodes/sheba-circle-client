@@ -36,7 +36,7 @@ export default async function EventsPage({ searchParams }: EventsPageProps) {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 -z-10"
         >
-          <div className="absolute -top-28 -right-20 size-[26rem] rounded-full bg-accent/60 blur-3xl" />
+          <div className="absolute -top-28 -right-20 size-104 rounded-full bg-accent/60 blur-3xl" />
           <div className="absolute top-1/2 -left-32 size-80 rounded-full bg-primary/10 blur-3xl" />
         </div>
 
